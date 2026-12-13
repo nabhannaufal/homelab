@@ -1,0 +1,4 @@
+dash.nabhan.my.id {
+	import cf_tls
+	reverse_proxy 192.168.50.7:3000
+}

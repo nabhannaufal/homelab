@@ -1,0 +1,11 @@
+router.nabhan.my.id {
+	import cf_tls
+	reverse_proxy https://192.168.50.1:8443 {
+		header_up Host 192.168.50.1:8443
+		header_up Origin https://192.168.50.1:8443
+		header_up Referer https://192.168.50.1:8443/
+		transport http {
+			tls_insecure_skip_verify
+		}
+	}
+}

@@ -1,0 +1,8 @@
+pve.nabhan.my.id {
+	import cf_tls
+	reverse_proxy https://192.168.50.2:8006 {
+		transport http {
+			tls_insecure_skip_verify
+		}
+	}
+}

@@ -1,0 +1,19 @@
+- Infrastructure:
+    - Proxmox VE:
+        icon: proxmox.png
+        href: https://pve.nabhan.my.id
+        description: GMKtec K8 Plus (192.168.50.2)
+    - ASUS RT-BE50:
+        icon: asus-router.png
+        href: https://router.nabhan.my.id
+        description: Main Router & DHCP (192.168.50.1)
+
+- Monitoring:
+    - Beszel:
+        icon: beszel.png
+        href: https://monitor.nabhan.my.id
+        description: Server CPU, RAM, Disk & Temps
+    - Uptime Kuma:
+        icon: uptime-kuma.png
+        href: https://status.nabhan.my.id
+        description: Service Uptime & SSL Alerts

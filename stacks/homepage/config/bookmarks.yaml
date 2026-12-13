@@ -1,0 +1,10 @@
+- Admin Consoles:
+    - Cloudflare DNS:
+        - abbr: CF
+          href: https://dash.cloudflare.com
+    - Tailscale Admin:
+        - abbr: TS
+          href: https://login.tailscale.com/admin/machines
+    - GitHub:
+        - abbr: GH
+          href: https://github.com
